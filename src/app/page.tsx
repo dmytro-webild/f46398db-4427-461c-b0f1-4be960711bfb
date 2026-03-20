@@ -55,15 +55,15 @@ export default function LandingPage() {
           testimonials={[
             {
               name: "Chef Marcus",              handle: "@marcusinthekitchen",              testimonial: "The most authentic Ethiopian butter I've found. It transforms every dish with its rich, aromatic flavor.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/brazilian-people-celebrating-easter_23-2151297741.jpg",              imageAlt: "happy customer chef cooking Ethiopian"
+              imageSrc: "http://img.b2bpic.net/free-photo/brazilian-people-celebrating-easter_23-2151297741.jpg?_wi=1",              imageAlt: "happy customer chef cooking Ethiopian"
             },
             {
               name: "Sarah L.",              handle: "@foodlover_eth",              testimonial: "Their homemade mustard is incredible. I use it on everything. Pure quality, no compromises.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-family-enjoying-food-together_23-2149228795.jpg",              imageAlt: "food enthusiast Ethiopian cuisine passionate"
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-family-enjoying-food-together_23-2149228795.jpg?_wi=1",              imageAlt: "food enthusiast Ethiopian cuisine passionate"
             },
             {
               name: "Restaurant Owner",              handle: "@taste_of_addis",              testimonial: "My customers keep asking about our condiments. Now I can proudly tell them where they come from.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/selling-plant-online-couples-happy-while-taking-photo-plants-by-mobile-phone_1150-26619.jpg",              imageAlt: "home chef cooking with quality butter"
+              imageSrc: "http://img.b2bpic.net/free-photo/selling-plant-online-couples-happy-while-taking-photo-plants-by-mobile-phone_1150-26619.jpg?_wi=1",              imageAlt: "home chef cooking with quality butter"
             }
           ]}
           mediaAnimation="slide-up"
@@ -157,15 +157,15 @@ export default function LandingPage() {
           testimonials={[
             {
               id: "1",              name: "Emma Rodriguez",              role: "Home Chef",              company: "Food Enthusiast",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/brazilian-people-celebrating-easter_23-2151297741.jpg",              imageAlt: "happy customer chef cooking Ethiopian"
+              imageSrc: "http://img.b2bpic.net/free-photo/brazilian-people-celebrating-easter_23-2151297741.jpg?_wi=2",              imageAlt: "happy customer chef cooking Ethiopian"
             },
             {
               id: "2",              name: "James Mitchell",              role: "Restaurant Owner",              company: "Addis Kitchen",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-family-enjoying-food-together_23-2149228795.jpg",              imageAlt: "food enthusiast Ethiopian cuisine passionate"
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-family-enjoying-food-together_23-2149228795.jpg?_wi=2",              imageAlt: "food enthusiast Ethiopian cuisine passionate"
             },
             {
               id: "3",              name: "Patricia Okonkwo",              role: "Food Blogger",              company: "Taste Chronicles",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/selling-plant-online-couples-happy-while-taking-photo-plants-by-mobile-phone_1150-26619.jpg",              imageAlt: "home chef cooking with quality butter"
+              imageSrc: "http://img.b2bpic.net/free-photo/selling-plant-online-couples-happy-while-taking-photo-plants-by-mobile-phone_1150-26619.jpg?_wi=2",              imageAlt: "home chef cooking with quality butter"
             },
             {
               id: "4",              name: "David Chen",              role: "Chef",              company: "Fusion Kitchen Studio",              rating: 5,
